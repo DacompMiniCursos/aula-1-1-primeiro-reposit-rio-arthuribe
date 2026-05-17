@@ -2,3 +2,9 @@ x = 10
 y = 5 
 resultado = x * y
 print("O resultado da multiplicação é:", resultado)
+
+
+if resultado % 2 == 0:
+    print("Par")
+else:
+    print("Impar")
